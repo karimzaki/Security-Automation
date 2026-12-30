@@ -1,6 +1,19 @@
 # Safety standard for security scripts
 
-> If the default action can hurt someone, the default is wrong.
+> Ten rules that stop a script from causing the next incident.
+
+## In plain words
+
+A script can repair a thousand accounts in one minute. It can also damage a thousand accounts in one minute. These ten rules make scripts safer: show the plan first, change only when asked, stop if the number is too high, and save the old values.
+
+<details>
+<summary><b>Words used on this page</b></summary>
+
+| Word | Meaning |
+|---|---|
+| Managed identity | An Azure account for a program. No password to store |
+
+</details>
 
 ## Ten rules
 

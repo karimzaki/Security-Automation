@@ -1,8 +1,8 @@
 # Security Automation: scripts that ask before they act
 
-> Automation does not remove risk. It moves it to the person who wrote the script.
+> PowerShell scripts for security work that show the plan before they change anything.
 
-I automate the work I have already done by hand and can explain. Every tool here plans first, changes only when told, and leaves evidence. The patterns are more important than the scripts, so start with them.
+This repository has scripts and design rules for automating security tasks in Microsoft 365. The scripts show you what they would do first. A script that changes something does so only when you add `-Apply`.
 
 ## Start here
 

@@ -1,6 +1,20 @@
 # Microsoft Graph for security work
 
-> An app with one powerful permission is an administrator without a face.
+> Find the programs that have administrator-level power in Microsoft 365.
+
+## In plain words
+
+Microsoft Graph is the interface that programs use to read and change Microsoft 365. Some programs hold permissions as strong as an administrator, and nobody remembers why. The first script here finds them. The second reads long lists correctly.
+
+<details>
+<summary><b>Words used on this page</b></summary>
+
+| Word | Meaning |
+|---|---|
+| Managed identity | An Azure account for a program. No password to store |
+| RBAC | Role-based access control: rights given through roles |
+
+</details>
 
 | Script | Purpose |
 |---|---|

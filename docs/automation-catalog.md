@@ -1,6 +1,23 @@
 # Automation catalog
 
-> One table, so nobody writes the same script twice.
+> Every script in one table.
+
+## In plain words
+
+All scripts from all my repositories, in one table. The last column tells you whether a script can change anything.
+
+<details>
+<summary><b>Words used on this page</b></summary>
+
+| Word | Meaning |
+|---|---|
+| Report-only | The rule records what it would do, but does not block |
+| DLP | Data loss prevention: rules that stop sensitive data from leaving |
+| DKIM | A digital signature on outgoing mail |
+| DMARC | Tells other mail systems what to do with mail that fails the checks |
+| SPF | The list of servers that may send mail for your domain |
+
+</details>
 
 | Script | Purpose | Changes anything? |
 |---|---|---|

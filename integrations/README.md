@@ -1,6 +1,21 @@
 # Integrations
 
-> Collect with a robot. Decide with a person.
+> Export software weaknesses from Defender into a simple work list.
+
+## In plain words
+
+This script reads software weaknesses from Defender and creates a work list, grouped by product. It has permission to read only. People decide what to fix, and a separate process installs the updates.
+
+<details>
+<summary><b>Words used on this page</b></summary>
+
+| Word | Meaning |
+|---|---|
+| PIM | Privileged Identity Management: administrator rights only when needed and for a limited time |
+| KQL | Kusto Query Language: used to search logs in Sentinel and Defender |
+| Managed identity | An Azure account for a program. No password to store |
+
+</details>
 
 ## Defender vulnerability collector
 

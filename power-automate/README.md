@@ -1,6 +1,19 @@
 # Flows and playbooks that do not repeat themselves
 
-> The second email is the one that makes people ignore the first.
+> Design automatic flows that do not repeat themselves or fail in silence.
+
+## In plain words
+
+An automatic flow can send a message, ask for approval or disable an account. The usual problem is that it runs twice, or fails without telling anybody. This page shows a flow design that prevents both.
+
+<details>
+<summary><b>Words used on this page</b></summary>
+
+| Word | Meaning |
+|---|---|
+| Managed identity | An Azure account for a program. No password to store |
+
+</details>
 
 ## Pattern
 
