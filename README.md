@@ -1,20 +1,42 @@
 # Security Automation
 
-Private Microsoft security engineering knowledge repository for reusable, sanitized resources.
+This repository has scripts and design rules for automating security tasks in Microsoft 365. The scripts show you what they would do first. A script that changes something does so only when you add `-Apply`.
 
-## Repository structure
+## Where to start
 
-| Directory | Purpose |
+1. Read the [safety standard](powershell/README.md).
+2. Copy the [script template](powershell/New-SafeScriptTemplate.ps1).
+3. Collect exposure data with the [vulnerability collector](integrations/Export-DefenderVulnerabilities.ps1).
+4. Review risky apps with the [permission audit](graph-api/Get-GraphAppPermissionAudit.ps1).
+
+## Contents
+
+| Area | What is there |
 |---|---|
-| [graph-api/](graph-api/) | Microsoft Graph integration examples |
-| [powershell/](powershell/) | Reusable PowerShell automation |
-| [power-automate/](power-automate/) | Sanitized workflow designs and connector examples |
-| [integrations/](integrations/) | Integration patterns and validation templates |
+| [PowerShell standard and template](powershell/README.md) | Plan, confirm, log, undo |
+| [Graph API](graph-api/README.md) | Paging, throttling and a permission audit |
+| [Integrations](integrations/README.md) | Defender vulnerability export |
+| [Power Automate and Logic Apps](power-automate/README.md) | Flow design that does not repeat itself |
+| [Automation catalog](docs/automation-catalog.md) | Every script in the suite in one table |
 
-## Contribution and security standards
+## Before you use it
 
-- Never commit credentials, secrets, personal data, customer names or live tenant identifiers.
-- Use sanitized samples and document prerequisites, permissions, supported versions and expected results.
-- Test changes in a non-production environment; document validation, exceptions and rollback where applicable.
-- Review changes and verify product guidance against [Microsoft Learn](https://learn.microsoft.com/graph/).
-- Treat examples as draft until tested and approved for deployment.
+Replace the values in `<ANGLE_BRACKETS>` with your own and try everything in a test environment first. The queries are checked with Microsoft's KQL parser and the scripts with the PowerShell parser (December 2026), but they have not been run in your tenant.
+
+The cases come from real work. Names, addresses, dates and other details that could identify an organization are removed. I also check designs against the Well-Architected Framework, the Cloud Adoption Framework, Zero Trust and the Microsoft cloud security benchmark; [Security-Architecture](https://github.com/karimzaki/Security-Architecture) explains how.
+
+## My other repositories
+
+| Repository | Subject |
+|---|---|
+| [isoc](https://github.com/karimzaki/isoc) | SOC runbooks, hunting and anonymized cases |
+| [Microsoft-Entra-ID](https://github.com/karimzaki/Microsoft-Entra-ID) | Identity, Conditional Access and privileged roles |
+| [Microsoft-Intune](https://github.com/karimzaki/Microsoft-Intune) | Device hardening, remediations and BYOD |
+| [Active-Directory](https://github.com/karimzaki/Active-Directory) | AD hardening and domain controller modernization |
+| [Microsoft-Sentinel](https://github.com/karimzaki/Microsoft-Sentinel) | Analytics rules, cost and coverage |
+| [Microsoft-Defender-XDR](https://github.com/karimzaki/Microsoft-Defender-XDR) | Exposure, custom detections and XDR operations |
+| [Microsoft-Purview](https://github.com/karimzaki/Microsoft-Purview) | Labels, DLP and Endpoint DLP |
+| [exchangeonline](https://github.com/karimzaki/exchangeonline) | Mail security and migrations |
+| [Security-Architecture](https://github.com/karimzaki/Security-Architecture) | Framework model, decisions and field lessons |
+
+Karim Zaki, Microsoft security architect. These are my own views. Corrections are welcome: open an issue.
