@@ -23,13 +23,13 @@ This repository has scripts and design rules for automating security tasks in Mi
 
 Replace the values in `<ANGLE_BRACKETS>` with your own and try everything in a test environment first. The queries are checked with Microsoft's KQL parser and the scripts with the PowerShell parser (December 2026), but they have not been run in your tenant.
 
-The cases come from real work. Names, addresses, dates and other details that could identify an organization are removed. I also check designs against the Well-Architected Framework, the Cloud Adoption Framework, Zero Trust and the Microsoft cloud security benchmark; [Security-Architecture](https://github.com/karimzaki/Security-Architecture) explains how.
+I write these guides from my experience with Microsoft security. The examples are general and do not describe a specific organization. I also check designs against the Well-Architected Framework, the Cloud Adoption Framework, Zero Trust and the Microsoft cloud security benchmark; [Security-Architecture](https://github.com/karimzaki/Security-Architecture) explains how.
 
 ## My other repositories
 
 | Repository | Subject |
 |---|---|
-| [isoc](https://github.com/karimzaki/isoc) | SOC runbooks, hunting and anonymized cases |
+| [isoc](https://github.com/karimzaki/isoc) | SOC runbooks, hunting and practical scenarios |
 | [Microsoft-Entra-ID](https://github.com/karimzaki/Microsoft-Entra-ID) | Identity, Conditional Access and privileged roles |
 | [Microsoft-Intune](https://github.com/karimzaki/Microsoft-Intune) | Device hardening, remediations and BYOD |
 | [Active-Directory](https://github.com/karimzaki/Active-Directory) | AD hardening and domain controller modernization |
