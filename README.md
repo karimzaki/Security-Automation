@@ -2,6 +2,13 @@
 
 This repository has scripts and design rules for automating security tasks in Microsoft 365. The scripts show you what they would do first. A script that changes something does so only when you add `-Apply`.
 
+## Portfolio and publishing
+
+- [Project and concept showcase](portfolio/README.md) — curated project briefs, WordPress article outlines and LinkedIn descriptions.
+- [Master portfolio catalog](https://github.com/karimzaki/Security-Architecture/blob/main/portfolio/catalog.md) — cross-repository project index and publication workflow.
+
+Technical resources remain the source of truth. Portfolio entries are drafts for review, not claims of public release or production validation.
+
 ## Where to start
 
 1. Read the [safety standard](powershell/README.md).
